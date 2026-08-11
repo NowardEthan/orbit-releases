@@ -1,52 +1,20 @@
 {
   "app": "orbit-lab",
   "manifestVersion": 1,
-  "latestVersion": "0.36.5-debug",
-  "latestVersionCode": 139,
-  "publishedAt": "2026-08-07",
-  "apkUrl": "https://github.com/NowardEthan/orbit-releases/releases/download/lab/orbit.apk",
+  "latestVersion": "0.36.6",
+  "latestVersionCode": 140,
+  "publishedAt": "2026-08-11",
+  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.36.6/orbit.apk",
   "minSupportedVersion": "0.1.0",
   "mandatory": false,
   "news": [
     {
-      "id": "lab-0.36.5-debug-2026-08-07",
-      "date": "2026-08-07",
-      "version": "0.36.5-debug",
-      "tag": "debug",
-      "title": "Artefatos - Markdown sem escapes",
-      "body": "Corrige artefatos que vinham com \\n e aspas escapadas: o leitor agora reidrata o Markdown antes de renderizar, inclusive em artefatos ja criados."
-    },
-    {
-      "id": "lab-0.36.4-debug-2026-08-07",
-      "date": "2026-08-07",
-      "version": "0.36.4-debug",
-      "tag": "debug",
-      "title": "Atelie - continuar editando",
-      "body": "Corrige o follow-up do Atelie: conversas com artefato agora mantem o alvo salvo e enviam a instrucao oculta nos proximos turnos, inclusive em respostas curtas como 'pode fazer'."
-    },
-    {
-      "id": "lab-0.36.3-debug-2026-08-07",
-      "date": "2026-08-07",
-      "version": "0.36.3-debug",
-      "tag": "debug",
-      "title": "Atelie - artefatos de verdade",
-      "body": "O Atelie agora cria um rascunho na Estante ao iniciar um brief e manda a Luna trabalhar no artefato em modo agentico, em vez de responder so em mensagem."
-    },
-    {
-      "id": "lab-0.36.2-debug-2026-08-07",
-      "date": "2026-08-07",
-      "version": "0.36.2-debug",
-      "tag": "debug",
-      "title": "Atelie - artefatos de design",
-      "body": "Pivot do Canvas manual para o Atelie da Luna: briefs de folder, identidade, landing, tela de app e post agora abrem conversas orientadas a criar artefatos de design renderizaveis."
-    },
-    {
-      "id": "lab-0.36.1-debug-2026-08-07",
-      "date": "2026-08-07",
-      "version": "0.36.1-debug",
-      "tag": "debug",
-      "title": "Canvas debug - permissoes e contexto",
-      "body": "Build debug para testar o Canvas sem tocar no canal estavel: libera workspaces no Firestore, corrige abertura do chat com contexto do canvas e ajusta contagem/stream dos elementos."
+      "id": "lab-0.36.6-2026-08-11",
+      "date": "2026-08-11",
+      "version": "0.36.6",
+      "tag": "novidade",
+      "title": "Reenvio mais confiavel",
+      "body": "Corrige o botao de reenviar em fluxos com artefatos, imagens e anexos: a Luna preserva o contexto original e regenera a resposta sem cair em cache antigo."
     },
     {
       "id": "lab-0.36.0-2026-08-07",
