@@ -1,13 +1,21 @@
 {
   "app": "orbit-lab",
   "manifestVersion": 1,
-  "latestVersion": "0.36.8",
-  "latestVersionCode": 142,
+  "latestVersion": "0.36.9",
+  "latestVersionCode": 143,
   "publishedAt": "2026-12-14",
-  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.36.8/orbit.apk",
+  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.36.9/orbit.apk",
   "minSupportedVersion": "0.1.0",
   "mandatory": false,
   "news": [
+    {
+      "id": "lab-0.36.9-2026-12-14",
+      "date": "2026-12-14",
+      "version": "0.36.9",
+      "tag": "novidade",
+      "title": "Respostas rápidas",
+      "body": "No papo do dia a dia a Luna responde bem mais rápido. Pedidos com ação (finanças, documentos, imagens, web) continuam no modo completo. Dá pra desligar em Ajustes → Preferências."
+    },
     {
       "id": "lab-0.36.8-2026-12-14",
       "date": "2026-12-14",
