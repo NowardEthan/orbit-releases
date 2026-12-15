@@ -1,13 +1,21 @@
 {
   "app": "orbit-lab",
   "manifestVersion": 1,
-  "latestVersion": "0.54.1",
-  "latestVersionCode": 192,
+  "latestVersion": "0.54.5",
+  "latestVersionCode": 196,
   "publishedAt": "2026-12-15",
-  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.54.1/orbit.apk",
+  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.54.5/orbit.apk",
   "minSupportedVersion": "0.1.0",
   "mandatory": false,
   "news": [
+    {
+      "id": "lab-0.54.5-2026-12-15",
+      "date": "2026-12-15",
+      "version": "0.54.5",
+      "tag": "novidade",
+      "title": "Nova build do Lab",
+      "body": "Build gerada pelo GitHub Actions."
+    },
     {
       "id": "lab-0.54.1-2026-12-15",
       "date": "2026-12-15",
@@ -156,14 +164,6 @@
       "id": "lab-0.36.8-2026-12-14",
       "date": "2026-12-14",
       "version": "0.36.8",
-      "tag": "novidade",
-      "title": "Luna de volta",
-      "body": "Servidor da Luna migrado para o Google Cloud (São Paulo). Respostas mais estáveis."
-    },
-    {
-      "id": "lab-0.35.22-2026-12-14",
-      "date": "2026-12-14",
-      "version": "0.35.22",
       "tag": "novidade",
       "title": "Luna de volta",
       "body": "Servidor da Luna migrado para o Google Cloud (São Paulo). Respostas mais estáveis."
