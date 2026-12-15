@@ -1,13 +1,21 @@
 {
   "app": "orbit-lab",
   "manifestVersion": 1,
-  "latestVersion": "0.41.1",
-  "latestVersionCode": 156,
+  "latestVersion": "0.42.1",
+  "latestVersionCode": 158,
   "publishedAt": "2026-12-15",
-  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.41.1/orbit.apk",
+  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.42.1/orbit.apk",
   "minSupportedVersion": "0.1.0",
   "mandatory": false,
   "news": [
+    {
+      "id": "lab-0.42.1-2026-12-15",
+      "date": "2026-12-15",
+      "version": "0.42.1",
+      "tag": "novidade",
+      "title": "Nova build do Lab",
+      "body": "Build gerada pelo GitHub Actions."
+    },
     {
       "id": "lab-0.41.1-2026-12-15",
       "date": "2026-12-15",
