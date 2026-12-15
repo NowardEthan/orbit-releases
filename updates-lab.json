@@ -1,13 +1,21 @@
 {
   "app": "orbit-lab",
   "manifestVersion": 1,
-  "latestVersion": "0.49.1",
-  "latestVersionCode": 173,
+  "latestVersion": "0.50.4",
+  "latestVersionCode": 178,
   "publishedAt": "2026-12-15",
-  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.49.1/orbit.apk",
+  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.50.4/orbit.apk",
   "minSupportedVersion": "0.1.0",
   "mandatory": false,
   "news": [
+    {
+      "id": "lab-0.50.4-2026-12-15",
+      "date": "2026-12-15",
+      "version": "0.50.4",
+      "tag": "novidade",
+      "title": "Nova build do Lab",
+      "body": "Build gerada pelo GitHub Actions."
+    },
     {
       "id": "lab-0.49.1-2026-12-15",
       "date": "2026-12-15",
@@ -159,14 +167,6 @@
       "tag": "novidade",
       "title": "Canvas - editor visual de UI",
       "body": "Novo módulo Canvas no OrbitLab: crie workspaces visuais, adicione elementos (cards, shapes, texto, imagens), use ferramentas de layout, histórico de versões e conversei com a Luna sobre seu design."
-    },
-    {
-      "id": "lab-0.35.26-2026-08-06",
-      "date": "2026-08-06",
-      "version": "0.35.26",
-      "tag": "novidade",
-      "title": "Polish completo das finanças",
-      "body": "Fix na bolha do chat head e nas telas de finanças: transferência não sobrescreve escolha manual; 'Pagar fatura' avisa quando falta conta débito; tokens semânticos próprios (verde/vermelho/âmbar); lua visual clássica; 'Simular aviso' só em debug; copy consistente (Painel→Resumo, Novo recorrente em vez de Novo fixo)."
     }
   ]
 }
