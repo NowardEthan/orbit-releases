@@ -1,13 +1,21 @@
 {
   "app": "orbit-lab",
   "manifestVersion": 1,
-  "latestVersion": "0.56.3",
-  "latestVersionCode": 203,
+  "latestVersion": "0.56.4",
+  "latestVersionCode": 204,
   "publishedAt": "2026-12-15",
-  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.56.3/orbit.apk",
+  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.56.4/orbit.apk",
   "minSupportedVersion": "0.1.0",
   "mandatory": false,
   "news": [
+    {
+      "id": "lab-0.56.4-2026-12-15",
+      "date": "2026-12-15",
+      "version": "0.56.4",
+      "tag": "novidade",
+      "title": "Painel novo do Mundo",
+      "body": "O painel Você agora ficou mais imersivo: hora e energia em destaque, agenda em linha do tempo, contas como cartões, mapa desenhado e pessoas por proximidade. No celular, quando alguém não responde, aparece o motivo e o botão Tentar de novo. A memória do mundo volta a atualizar em histórias longas."
+    },
     {
       "id": "lab-0.56.3-2026-12-15",
       "date": "2026-12-15",
@@ -156,14 +164,6 @@
       "id": "lab-0.37.1-2026-12-14",
       "date": "2026-12-14",
       "version": "0.37.1",
-      "tag": "novidade",
-      "title": "Nova build do Lab",
-      "body": "Build gerada pelo GitHub Actions."
-    },
-    {
-      "id": "lab-0.37.0-2026-12-14",
-      "date": "2026-12-14",
-      "version": "0.37.0",
       "tag": "novidade",
       "title": "Nova build do Lab",
       "body": "Build gerada pelo GitHub Actions."
