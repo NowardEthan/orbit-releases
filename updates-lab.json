@@ -1,13 +1,21 @@
 {
   "app": "orbit-lab",
   "manifestVersion": 1,
-  "latestVersion": "0.56.8",
-  "latestVersionCode": 208,
+  "latestVersion": "0.56.9",
+  "latestVersionCode": 209,
   "publishedAt": "2026-12-16",
-  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.56.8/orbit.apk",
+  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.56.9/orbit.apk",
   "minSupportedVersion": "0.1.0",
   "mandatory": false,
   "news": [
+    {
+      "id": "lab-0.56.9-2026-12-16",
+      "date": "2026-12-16",
+      "version": "0.56.9",
+      "tag": "novidade",
+      "title": "E-mails separados",
+      "body": "E-mails que chegavam grudados num só agora aparecem separados, inclusive os que já estavam salvos."
+    },
     {
       "id": "lab-0.56.8-2026-12-16",
       "date": "2026-12-16",
@@ -156,14 +164,6 @@
       "id": "lab-0.42.1-2026-12-15",
       "date": "2026-12-15",
       "version": "0.42.1",
-      "tag": "novidade",
-      "title": "Nova build do Lab",
-      "body": "Build gerada pelo GitHub Actions."
-    },
-    {
-      "id": "lab-0.41.1-2026-12-15",
-      "date": "2026-12-15",
-      "version": "0.41.1",
       "tag": "novidade",
       "title": "Nova build do Lab",
       "body": "Build gerada pelo GitHub Actions."
