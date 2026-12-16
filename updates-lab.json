@@ -1,13 +1,21 @@
 {
   "app": "orbit-lab",
   "manifestVersion": 1,
-  "latestVersion": "0.57.8",
-  "latestVersionCode": 218,
+  "latestVersion": "0.58.0",
+  "latestVersionCode": 221,
   "publishedAt": "2026-12-16",
-  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.57.8/orbit.apk",
+  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.58.0/orbit.apk",
   "minSupportedVersion": "0.1.0",
   "mandatory": false,
   "news": [
+    {
+      "id": "lab-0.58.0-2026-12-16",
+      "date": "2026-12-16",
+      "version": "0.58.0",
+      "tag": "novidade",
+      "title": "Mural: a rede social do jogo",
+      "body": "Novo app Mural no celular: personagens e gente da cidade postam, você posta, curte e comenta, e o narrador fica sabendo. Fotos só são geradas quando você toca. Também: refazer mensagem a partir de um ponto, fim do «null» nas respostas e contatos que não quebram mais."
+    },
     {
       "id": "lab-0.57.8-2026-12-16",
       "date": "2026-12-16",
@@ -156,14 +164,6 @@
       "id": "lab-0.52.1-2026-12-15",
       "date": "2026-12-15",
       "version": "0.52.1",
-      "tag": "novidade",
-      "title": "Nova build do Lab",
-      "body": "Build gerada pelo GitHub Actions."
-    },
-    {
-      "id": "lab-0.51.1-2026-12-15",
-      "date": "2026-12-15",
-      "version": "0.51.1",
       "tag": "novidade",
       "title": "Nova build do Lab",
       "body": "Build gerada pelo GitHub Actions."
