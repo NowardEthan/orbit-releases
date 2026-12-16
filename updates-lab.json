@@ -1,13 +1,21 @@
 {
   "app": "orbit-lab",
   "manifestVersion": 1,
-  "latestVersion": "0.56.5",
-  "latestVersionCode": 205,
+  "latestVersion": "0.56.6",
+  "latestVersionCode": 206,
   "publishedAt": "2026-12-16",
-  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.56.5/orbit.apk",
+  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.56.6/orbit.apk",
   "minSupportedVersion": "0.1.0",
   "mandatory": false,
   "news": [
+    {
+      "id": "lab-0.56.6-2026-12-16",
+      "date": "2026-12-16",
+      "version": "0.56.6",
+      "tag": "novidade",
+      "title": "Boca a boca no Mundo",
+      "body": "Personagens só sabem o que viram, ouviram ou alguém contou, e a notícia anda entre quem tem motivo pra saber. No banco, bilhões voltam a ser bilhões e limite de cartão não soma no saldo."
+    },
     {
       "id": "lab-0.56.5-2026-12-16",
       "date": "2026-12-16",
@@ -156,14 +164,6 @@
       "id": "lab-0.40.1-2026-12-15",
       "date": "2026-12-15",
       "version": "0.40.1",
-      "tag": "novidade",
-      "title": "Nova build do Lab",
-      "body": "Build gerada pelo GitHub Actions."
-    },
-    {
-      "id": "lab-0.38.0-2026-12-15",
-      "date": "2026-12-15",
-      "version": "0.38.0",
       "tag": "novidade",
       "title": "Nova build do Lab",
       "body": "Build gerada pelo GitHub Actions."
