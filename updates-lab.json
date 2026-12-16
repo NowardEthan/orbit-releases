@@ -1,13 +1,21 @@
 {
   "app": "orbit-lab",
   "manifestVersion": 1,
-  "latestVersion": "0.56.4",
-  "latestVersionCode": 204,
-  "publishedAt": "2026-12-15",
-  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.56.4/orbit.apk",
+  "latestVersion": "0.56.5",
+  "latestVersionCode": 205,
+  "publishedAt": "2026-12-16",
+  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.56.5/orbit.apk",
   "minSupportedVersion": "0.1.0",
   "mandatory": false,
   "news": [
+    {
+      "id": "lab-0.56.5-2026-12-16",
+      "date": "2026-12-16",
+      "version": "0.56.5",
+      "tag": "novidade",
+      "title": "Celular mais certinho",
+      "body": "Quem está do seu lado na cena fala pessoalmente em vez de mandar a fala por mensagem."
+    },
     {
       "id": "lab-0.56.4-2026-12-15",
       "date": "2026-12-15",
@@ -156,14 +164,6 @@
       "id": "lab-0.38.0-2026-12-15",
       "date": "2026-12-15",
       "version": "0.38.0",
-      "tag": "novidade",
-      "title": "Nova build do Lab",
-      "body": "Build gerada pelo GitHub Actions."
-    },
-    {
-      "id": "lab-0.37.1-2026-12-14",
-      "date": "2026-12-14",
-      "version": "0.37.1",
       "tag": "novidade",
       "title": "Nova build do Lab",
       "body": "Build gerada pelo GitHub Actions."
