@@ -1,13 +1,21 @@
 {
   "app": "orbit-lab",
   "manifestVersion": 1,
-  "latestVersion": "0.56.7",
-  "latestVersionCode": 207,
+  "latestVersion": "0.56.8",
+  "latestVersionCode": 208,
   "publishedAt": "2026-12-16",
-  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.56.7/orbit.apk",
+  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.56.8/orbit.apk",
   "minSupportedVersion": "0.1.0",
   "mandatory": false,
   "news": [
+    {
+      "id": "lab-0.56.8-2026-12-16",
+      "date": "2026-12-16",
+      "version": "0.56.8",
+      "tag": "novidade",
+      "title": "Ajuste no conteúdo adulto",
+      "body": "Com Conteúdo adulto ligado, o narrador não corta mais a cena usando a personagem como desculpa."
+    },
     {
       "id": "lab-0.56.7-2026-12-16",
       "date": "2026-12-16",
@@ -156,14 +164,6 @@
       "id": "lab-0.41.1-2026-12-15",
       "date": "2026-12-15",
       "version": "0.41.1",
-      "tag": "novidade",
-      "title": "Nova build do Lab",
-      "body": "Build gerada pelo GitHub Actions."
-    },
-    {
-      "id": "lab-0.40.2-2026-12-15",
-      "date": "2026-12-15",
-      "version": "0.40.2",
       "tag": "novidade",
       "title": "Nova build do Lab",
       "body": "Build gerada pelo GitHub Actions."
