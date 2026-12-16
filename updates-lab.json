@@ -1,13 +1,21 @@
 {
   "app": "orbit-lab",
   "manifestVersion": 1,
-  "latestVersion": "0.58.1",
-  "latestVersionCode": 222,
+  "latestVersion": "0.59.0",
+  "latestVersionCode": 224,
   "publishedAt": "2026-12-16",
-  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.58.1/orbit.apk",
+  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.59.0/orbit.apk",
   "minSupportedVersion": "0.1.0",
   "mandatory": false,
   "news": [
+    {
+      "id": "lab-0.59.0-2026-12-16",
+      "date": "2026-12-16",
+      "version": "0.59.0",
+      "tag": "novidade",
+      "title": "Roleplay com visual novo",
+      "body": "Lista com continuar de onde parou, cena com rostos e atalhos fixos, editor de mundo e memória reorganizados, e narrador mais focado."
+    },
     {
       "id": "lab-0.58.1-2026-12-16",
       "date": "2026-12-16",
@@ -156,14 +164,6 @@
       "id": "lab-0.54.5-2026-12-15",
       "date": "2026-12-15",
       "version": "0.54.5",
-      "tag": "novidade",
-      "title": "Nova build do Lab",
-      "body": "Build gerada pelo GitHub Actions."
-    },
-    {
-      "id": "lab-0.54.1-2026-12-15",
-      "date": "2026-12-15",
-      "version": "0.54.1",
       "tag": "novidade",
       "title": "Nova build do Lab",
       "body": "Build gerada pelo GitHub Actions."
