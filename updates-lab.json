@@ -1,13 +1,21 @@
 {
   "app": "orbit-lab",
   "manifestVersion": 1,
-  "latestVersion": "0.57.1",
-  "latestVersionCode": 211,
+  "latestVersion": "0.57.2",
+  "latestVersionCode": 212,
   "publishedAt": "2026-12-16",
-  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.57.1/orbit.apk",
+  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.57.2/orbit.apk",
   "minSupportedVersion": "0.1.0",
   "mandatory": false,
   "news": [
+    {
+      "id": "lab-0.57.2-2026-12-16",
+      "date": "2026-12-16",
+      "version": "0.57.2",
+      "tag": "novidade",
+      "title": "Celular novo",
+      "body": "O celular do jogo ganhou um visual mais convincente: tela inicial com widgets e dock, Mensagens com busca e quem está por perto, conversas com vistos na bolha, e e-mail, banco, galeria, agenda, notas e ajustes renovados. Contatos com traço ou nomes grudados foram corrigidos."
+    },
     {
       "id": "lab-0.57.1-2026-12-16",
       "date": "2026-12-16",
@@ -156,14 +164,6 @@
       "id": "lab-0.46.1-2026-12-15",
       "date": "2026-12-15",
       "version": "0.46.1",
-      "tag": "novidade",
-      "title": "Nova build do Lab",
-      "body": "Build gerada pelo GitHub Actions."
-    },
-    {
-      "id": "lab-0.44.1-2026-12-15",
-      "date": "2026-12-15",
-      "version": "0.44.1",
       "tag": "novidade",
       "title": "Nova build do Lab",
       "body": "Build gerada pelo GitHub Actions."
