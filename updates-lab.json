@@ -1,13 +1,21 @@
 {
   "app": "orbit-lab",
   "manifestVersion": 1,
-  "latestVersion": "0.58.0",
-  "latestVersionCode": 221,
+  "latestVersion": "0.58.1",
+  "latestVersionCode": 222,
   "publishedAt": "2026-12-16",
-  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.58.0/orbit.apk",
+  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.58.1/orbit.apk",
   "minSupportedVersion": "0.1.0",
   "mandatory": false,
   "news": [
+    {
+      "id": "lab-0.58.1-2026-12-16",
+      "date": "2026-12-16",
+      "version": "0.58.1",
+      "tag": "novidade",
+      "title": "Personagens sabem só o que viveram",
+      "body": "O narrador agora sabe o que cada pessoa da cena NÃO sabe (cenas em que não estava, conversas suas com outros pelo celular) e ninguém lê notificação do seu celular. Regras de clareza e texto menos aleatório."
+    },
     {
       "id": "lab-0.58.0-2026-12-16",
       "date": "2026-12-16",
@@ -156,14 +164,6 @@
       "id": "lab-0.54.1-2026-12-15",
       "date": "2026-12-15",
       "version": "0.54.1",
-      "tag": "novidade",
-      "title": "Nova build do Lab",
-      "body": "Build gerada pelo GitHub Actions."
-    },
-    {
-      "id": "lab-0.52.1-2026-12-15",
-      "date": "2026-12-15",
-      "version": "0.52.1",
       "tag": "novidade",
       "title": "Nova build do Lab",
       "body": "Build gerada pelo GitHub Actions."
