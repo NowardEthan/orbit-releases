@@ -1,13 +1,21 @@
 {
   "app": "orbit-lab",
   "manifestVersion": 1,
-  "latestVersion": "0.56.6",
-  "latestVersionCode": 206,
+  "latestVersion": "0.56.7",
+  "latestVersionCode": 207,
   "publishedAt": "2026-12-16",
-  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.56.6/orbit.apk",
+  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.56.7/orbit.apk",
   "minSupportedVersion": "0.1.0",
   "mandatory": false,
   "news": [
+    {
+      "id": "lab-0.56.7-2026-12-16",
+      "date": "2026-12-16",
+      "version": "0.56.7",
+      "tag": "novidade",
+      "title": "Fotos com os personagens certos",
+      "body": "Ao tirar foto, escolha quem aparece: cada pessoa usa a foto de perfil como rosto. Personagens que são IA aparecem numa tela, não como gente. Novo: opção Conteúdo adulto (+18) no editor do mundo."
+    },
     {
       "id": "lab-0.56.6-2026-12-16",
       "date": "2026-12-16",
@@ -156,14 +164,6 @@
       "id": "lab-0.40.2-2026-12-15",
       "date": "2026-12-15",
       "version": "0.40.2",
-      "tag": "novidade",
-      "title": "Nova build do Lab",
-      "body": "Build gerada pelo GitHub Actions."
-    },
-    {
-      "id": "lab-0.40.1-2026-12-15",
-      "date": "2026-12-15",
-      "version": "0.40.1",
       "tag": "novidade",
       "title": "Nova build do Lab",
       "body": "Build gerada pelo GitHub Actions."
