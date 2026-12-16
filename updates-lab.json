@@ -1,13 +1,21 @@
 {
   "app": "orbit-lab",
   "manifestVersion": 1,
-  "latestVersion": "0.57.4",
-  "latestVersionCode": 214,
+  "latestVersion": "0.57.5",
+  "latestVersionCode": 215,
   "publishedAt": "2026-12-16",
-  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.57.4/orbit.apk",
+  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.57.5/orbit.apk",
   "minSupportedVersion": "0.1.0",
   "mandatory": false,
   "news": [
+    {
+      "id": "lab-0.57.5-2026-12-16",
+      "date": "2026-12-16",
+      "version": "0.57.5",
+      "tag": "novidade",
+      "title": "Desfazer de verdade",
+      "body": "Refazer ou apagar a última narração volta dinheiro, bateria, XP e relações. Relação acima de 100 vira «Além do máximo». No máximo 5 objetivos ativos e narração em português limpo."
+    },
     {
       "id": "lab-0.57.4-2026-12-16",
       "date": "2026-12-16",
@@ -156,14 +164,6 @@
       "id": "lab-0.49.1-2026-12-15",
       "date": "2026-12-15",
       "version": "0.49.1",
-      "tag": "novidade",
-      "title": "Nova build do Lab",
-      "body": "Build gerada pelo GitHub Actions."
-    },
-    {
-      "id": "lab-0.47.1-2026-12-15",
-      "date": "2026-12-15",
-      "version": "0.47.1",
       "tag": "novidade",
       "title": "Nova build do Lab",
       "body": "Build gerada pelo GitHub Actions."
