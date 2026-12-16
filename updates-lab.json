@@ -1,13 +1,21 @@
 {
   "app": "orbit-lab",
   "manifestVersion": 1,
-  "latestVersion": "0.57.7",
-  "latestVersionCode": 217,
+  "latestVersion": "0.57.8",
+  "latestVersionCode": 218,
   "publishedAt": "2026-12-16",
-  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.57.7/orbit.apk",
+  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.57.8/orbit.apk",
   "minSupportedVersion": "0.1.0",
   "mandatory": false,
   "news": [
+    {
+      "id": "lab-0.57.8-2026-12-16",
+      "date": "2026-12-16",
+      "version": "0.57.8",
+      "tag": "novidade",
+      "title": "Custo por narração",
+      "body": "Cada narração mostra quanto custou (US$ e tokens). O aviso de mensagem na cena agora mostra quem mandou de verdade."
+    },
     {
       "id": "lab-0.57.7-2026-12-16",
       "date": "2026-12-16",
@@ -156,14 +164,6 @@
       "id": "lab-0.51.1-2026-12-15",
       "date": "2026-12-15",
       "version": "0.51.1",
-      "tag": "novidade",
-      "title": "Nova build do Lab",
-      "body": "Build gerada pelo GitHub Actions."
-    },
-    {
-      "id": "lab-0.50.4-2026-12-15",
-      "date": "2026-12-15",
-      "version": "0.50.4",
       "tag": "novidade",
       "title": "Nova build do Lab",
       "body": "Build gerada pelo GitHub Actions."
