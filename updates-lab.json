@@ -1,13 +1,21 @@
 {
   "app": "orbit-lab",
   "manifestVersion": 1,
-  "latestVersion": "0.57.2",
-  "latestVersionCode": 212,
+  "latestVersion": "0.57.3",
+  "latestVersionCode": 213,
   "publishedAt": "2026-12-16",
-  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.57.2/orbit.apk",
+  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.57.3/orbit.apk",
   "minSupportedVersion": "0.1.0",
   "mandatory": false,
   "news": [
+    {
+      "id": "lab-0.57.3-2026-12-16",
+      "date": "2026-12-16",
+      "version": "0.57.3",
+      "tag": "novidade",
+      "title": "Saldo em bilhões",
+      "body": "O banco agora entende 2B, bn, M e billion, e conserta a conta que tinha ficado com o número sem o bilhão."
+    },
     {
       "id": "lab-0.57.2-2026-12-16",
       "date": "2026-12-16",
@@ -156,14 +164,6 @@
       "id": "lab-0.46.2-2026-12-15",
       "date": "2026-12-15",
       "version": "0.46.2",
-      "tag": "novidade",
-      "title": "Nova build do Lab",
-      "body": "Build gerada pelo GitHub Actions."
-    },
-    {
-      "id": "lab-0.46.1-2026-12-15",
-      "date": "2026-12-15",
-      "version": "0.46.1",
       "tag": "novidade",
       "title": "Nova build do Lab",
       "body": "Build gerada pelo GitHub Actions."
