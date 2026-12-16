@@ -1,13 +1,21 @@
 {
   "app": "orbit-lab",
   "manifestVersion": 1,
-  "latestVersion": "0.57.0",
-  "latestVersionCode": 210,
+  "latestVersion": "0.57.1",
+  "latestVersionCode": 211,
   "publishedAt": "2026-12-16",
-  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.57.0/orbit.apk",
+  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.57.1/orbit.apk",
   "minSupportedVersion": "0.1.0",
   "mandatory": false,
   "news": [
+    {
+      "id": "lab-0.57.1-2026-12-16",
+      "date": "2026-12-16",
+      "version": "0.57.1",
+      "tag": "novidade",
+      "title": "Memória sem travar",
+      "body": "A memória do mundo não trava mais em cenas adultas: resume de forma breve e, se o modelo recusar, tenta com o modelo do narrador."
+    },
     {
       "id": "lab-0.57.0-2026-12-16",
       "date": "2026-12-16",
@@ -156,14 +164,6 @@
       "id": "lab-0.44.1-2026-12-15",
       "date": "2026-12-15",
       "version": "0.44.1",
-      "tag": "novidade",
-      "title": "Nova build do Lab",
-      "body": "Build gerada pelo GitHub Actions."
-    },
-    {
-      "id": "lab-0.43.1-2026-12-15",
-      "date": "2026-12-15",
-      "version": "0.43.1",
       "tag": "novidade",
       "title": "Nova build do Lab",
       "body": "Build gerada pelo GitHub Actions."
