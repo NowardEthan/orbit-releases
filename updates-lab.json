@@ -1,13 +1,21 @@
 {
   "app": "orbit-lab",
   "manifestVersion": 1,
-  "latestVersion": "0.69.0",
-  "latestVersionCode": 240,
+  "latestVersion": "0.70.0",
+  "latestVersionCode": 241,
   "publishedAt": "2026-12-17",
-  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.69.0/orbit.apk",
+  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.70.0/orbit.apk",
   "minSupportedVersion": "0.1.0",
   "mandatory": false,
   "news": [
+    {
+      "id": "lab-0.70.0-2026-12-17",
+      "date": "2026-12-17",
+      "version": "0.70.0",
+      "tag": "novidade",
+      "title": "Lojas no celular e banco pela história",
+      "body": "App Lojas com lojas do seu mundo, carrinho e entrega no relógio do jogo; banco atualiza o saldo pelo que a história diz; Papo com papel de parede e nova conversa."
+    },
     {
       "id": "lab-0.69.0-2026-12-17",
       "date": "2026-12-17",
@@ -159,14 +167,6 @@
       "tag": "novidade",
       "title": "Celular novo",
       "body": "O celular do jogo ganhou um visual mais convincente: tela inicial com widgets e dock, Mensagens com busca e quem está por perto, conversas com vistos na bolha, e e-mail, banco, galeria, agenda, notas e ajustes renovados. Contatos com traço ou nomes grudados foram corrigidos."
-    },
-    {
-      "id": "lab-0.57.1-2026-12-16",
-      "date": "2026-12-16",
-      "version": "0.57.1",
-      "tag": "novidade",
-      "title": "Memória sem travar",
-      "body": "A memória do mundo não trava mais em cenas adultas: resume de forma breve e, se o modelo recusar, tenta com o modelo do narrador."
     }
   ]
 }
