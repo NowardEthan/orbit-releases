@@ -1,13 +1,21 @@
 {
   "app": "orbit-lab",
   "manifestVersion": 1,
-  "latestVersion": "0.63.0",
-  "latestVersionCode": 229,
+  "latestVersion": "0.64.0",
+  "latestVersionCode": 230,
   "publishedAt": "2026-12-17",
-  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.63.0/orbit.apk",
+  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.64.0/orbit.apk",
   "minSupportedVersion": "0.1.0",
   "mandatory": false,
   "news": [
+    {
+      "id": "lab-0.64.0-2026-12-17",
+      "date": "2026-12-17",
+      "version": "0.64.0",
+      "tag": "novidade",
+      "title": "Roleplay: corpo e preços",
+      "body": "Fome, sono e ferimentos andam com o relógio da história. Compras comuns têm preço de verdade e o app cobra. Você só usa o que tem no inventário."
+    },
     {
       "id": "lab-0.63.0-2026-12-17",
       "date": "2026-12-17",
@@ -159,14 +167,6 @@
       "tag": "novidade",
       "title": "Celular mais certinho",
       "body": "Quem está do seu lado na cena fala pessoalmente em vez de mandar a fala por mensagem."
-    },
-    {
-      "id": "lab-0.56.4-2026-12-15",
-      "date": "2026-12-15",
-      "version": "0.56.4",
-      "tag": "novidade",
-      "title": "Painel novo do Mundo",
-      "body": "O painel Você agora ficou mais imersivo: hora e energia em destaque, agenda em linha do tempo, contas como cartões, mapa desenhado e pessoas por proximidade. No celular, quando alguém não responde, aparece o motivo e o botão Tentar de novo. A memória do mundo volta a atualizar em histórias longas."
     }
   ]
 }
