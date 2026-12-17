@@ -1,13 +1,21 @@
 {
   "app": "orbit-lab",
   "manifestVersion": 1,
-  "latestVersion": "0.62.0",
-  "latestVersionCode": 228,
-  "publishedAt": "2026-12-16",
-  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.62.0/orbit.apk",
+  "latestVersion": "0.63.0",
+  "latestVersionCode": 229,
+  "publishedAt": "2026-12-17",
+  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.63.0/orbit.apk",
   "minSupportedVersion": "0.1.0",
   "mandatory": false,
   "news": [
+    {
+      "id": "lab-0.63.0-2026-12-17",
+      "date": "2026-12-17",
+      "version": "0.63.0",
+      "tag": "novidade",
+      "title": "Roleplay: o mundo se move",
+      "body": "Rotinas das pessoas, data e aniversários, feriados, clima do dia, deslocamento com passagem e tempo, cartas que levam dias em épocas antigas e boatos da praça."
+    },
     {
       "id": "lab-0.62.0-2026-12-16",
       "date": "2026-12-16",
@@ -159,14 +167,6 @@
       "tag": "novidade",
       "title": "Painel novo do Mundo",
       "body": "O painel Você agora ficou mais imersivo: hora e energia em destaque, agenda em linha do tempo, contas como cartões, mapa desenhado e pessoas por proximidade. No celular, quando alguém não responde, aparece o motivo e o botão Tentar de novo. A memória do mundo volta a atualizar em histórias longas."
-    },
-    {
-      "id": "lab-0.56.3-2026-12-15",
-      "date": "2026-12-15",
-      "version": "0.56.3",
-      "tag": "novidade",
-      "title": "Mundo: celular e história conversam",
-      "body": "Mensagens do celular entram na história e o narrador lembra delas. Quem te responde sabe o que rolou na cena com você. Recomeçar um mundo limpa a memória antiga, e refazer uma cena não deixa lembrança do que não aconteceu."
     }
   ]
 }
