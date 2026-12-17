@@ -1,13 +1,21 @@
 {
   "app": "orbit-lab",
   "manifestVersion": 1,
-  "latestVersion": "0.64.0",
-  "latestVersionCode": 230,
+  "latestVersion": "0.65.1",
+  "latestVersionCode": 232,
   "publishedAt": "2026-12-17",
-  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.64.0/orbit.apk",
+  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.65.1/orbit.apk",
   "minSupportedVersion": "0.1.0",
   "mandatory": false,
   "news": [
+    {
+      "id": "lab-0.65.1-2026-12-17",
+      "date": "2026-12-17",
+      "version": "0.65.1",
+      "tag": "novidade",
+      "title": "Roleplay: carreira e correções",
+      "body": "Avaliação mensal com promoção, aumento, advertência e demissão. Experiência por área e vagas da semana com chance e indicação. Corrigido: personagem aparecendo do seu lado sem estar na cena."
+    },
     {
       "id": "lab-0.64.0-2026-12-17",
       "date": "2026-12-17",
@@ -159,14 +167,6 @@
       "tag": "novidade",
       "title": "Boca a boca no Mundo",
       "body": "Personagens só sabem o que viram, ouviram ou alguém contou, e a notícia anda entre quem tem motivo pra saber. No banco, bilhões voltam a ser bilhões e limite de cartão não soma no saldo."
-    },
-    {
-      "id": "lab-0.56.5-2026-12-16",
-      "date": "2026-12-16",
-      "version": "0.56.5",
-      "tag": "novidade",
-      "title": "Celular mais certinho",
-      "body": "Quem está do seu lado na cena fala pessoalmente em vez de mandar a fala por mensagem."
     }
   ]
 }
