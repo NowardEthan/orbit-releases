@@ -1,13 +1,21 @@
 {
   "app": "orbit-lab",
   "manifestVersion": 1,
-  "latestVersion": "0.66.3",
-  "latestVersionCode": 236,
+  "latestVersion": "0.67.0",
+  "latestVersionCode": 237,
   "publishedAt": "2026-12-17",
-  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.66.3/orbit.apk",
+  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.67.0/orbit.apk",
   "minSupportedVersion": "0.1.0",
   "mandatory": false,
   "news": [
+    {
+      "id": "lab-0.67.0-2026-12-17",
+      "date": "2026-12-17",
+      "version": "0.67.0",
+      "tag": "novidade",
+      "title": "Celular ligado à história",
+      "body": "Novos apps no celular do roleplay: Por perto (lugares do bairro com horário e preço), Busca, Pistas e grupos nas Mensagens. O Mural ganhou a aba Perto de você, encontros marcados por mensagem vão pra agenda e dá pra mostrar um post pra alguém."
+    },
     {
       "id": "lab-0.66.3-2026-12-17",
       "date": "2026-12-17",
@@ -159,14 +167,6 @@
       "tag": "novidade",
       "title": "Ajuste no conteúdo adulto",
       "body": "Com Conteúdo adulto ligado, o narrador não corta mais a cena usando a personagem como desculpa."
-    },
-    {
-      "id": "lab-0.56.7-2026-12-16",
-      "date": "2026-12-16",
-      "version": "0.56.7",
-      "tag": "novidade",
-      "title": "Fotos com os personagens certos",
-      "body": "Ao tirar foto, escolha quem aparece: cada pessoa usa a foto de perfil como rosto. Personagens que são IA aparecem numa tela, não como gente. Novo: opção Conteúdo adulto (+18) no editor do mundo."
     }
   ]
 }
