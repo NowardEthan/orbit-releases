@@ -1,13 +1,21 @@
 {
   "app": "orbit-lab",
   "manifestVersion": 1,
-  "latestVersion": "0.70.0",
-  "latestVersionCode": 241,
+  "latestVersion": "0.70.1",
+  "latestVersionCode": 242,
   "publishedAt": "2026-12-17",
-  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.70.0/orbit.apk",
+  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.70.1/orbit.apk",
   "minSupportedVersion": "0.1.0",
   "mandatory": false,
   "news": [
+    {
+      "id": "lab-0.70.1-2026-12-17",
+      "date": "2026-12-17",
+      "version": "0.70.1",
+      "tag": "novidade",
+      "title": "Saldo certinho no banco",
+      "body": "Saldo grande cabe numa linha com resumo (≈ 10 bi); Atualizar pela história mostra opções e aceita valor digitado."
+    },
     {
       "id": "lab-0.70.0-2026-12-17",
       "date": "2026-12-17",
@@ -159,14 +167,6 @@
       "tag": "novidade",
       "title": "Saldo em bilhões",
       "body": "O banco agora entende 2B, bn, M e billion, e conserta a conta que tinha ficado com o número sem o bilhão."
-    },
-    {
-      "id": "lab-0.57.2-2026-12-16",
-      "date": "2026-12-16",
-      "version": "0.57.2",
-      "tag": "novidade",
-      "title": "Celular novo",
-      "body": "O celular do jogo ganhou um visual mais convincente: tela inicial com widgets e dock, Mensagens com busca e quem está por perto, conversas com vistos na bolha, e e-mail, banco, galeria, agenda, notas e ajustes renovados. Contatos com traço ou nomes grudados foram corrigidos."
     }
   ]
 }
