@@ -1,13 +1,21 @@
 {
   "app": "orbit-lab",
   "manifestVersion": 1,
-  "latestVersion": "0.67.1",
-  "latestVersionCode": 238,
+  "latestVersion": "0.68.0",
+  "latestVersionCode": 239,
   "publishedAt": "2026-12-17",
-  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.67.1/orbit.apk",
+  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.68.0/orbit.apk",
   "minSupportedVersion": "0.1.0",
   "mandatory": false,
   "news": [
+    {
+      "id": "lab-0.68.0-2026-12-17",
+      "date": "2026-12-17",
+      "version": "0.68.0",
+      "tag": "novidade",
+      "title": "Papo: grupos que vivem",
+      "body": "O app de mensagens do roleplay virou o Papo. Grupos aparecem quando a história te coloca neles, o pessoal conversa sozinho sobre a rotina e manda PDFs, documentos e links que dá pra abrir."
+    },
     {
       "id": "lab-0.67.1-2026-12-17",
       "date": "2026-12-17",
@@ -159,14 +167,6 @@
       "tag": "novidade",
       "title": "Fofoca com motivo",
       "body": "O narrador sabe em quais cenas cada personagem não estava: ninguém fica sabendo do que não viu, a não ser que alguém conte."
-    },
-    {
-      "id": "lab-0.56.9-2026-12-16",
-      "date": "2026-12-16",
-      "version": "0.56.9",
-      "tag": "novidade",
-      "title": "E-mails separados",
-      "body": "E-mails que chegavam grudados num só agora aparecem separados, inclusive os que já estavam salvos."
     }
   ]
 }
