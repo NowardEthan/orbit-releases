@@ -1,13 +1,21 @@
 {
   "app": "orbit-lab",
   "manifestVersion": 1,
-  "latestVersion": "0.68.0",
-  "latestVersionCode": 239,
+  "latestVersion": "0.69.0",
+  "latestVersionCode": 240,
   "publishedAt": "2026-12-17",
-  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.68.0/orbit.apk",
+  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.69.0/orbit.apk",
   "minSupportedVersion": "0.1.0",
   "mandatory": false,
   "news": [
+    {
+      "id": "lab-0.69.0-2026-12-17",
+      "date": "2026-12-17",
+      "version": "0.69.0",
+      "tag": "novidade",
+      "title": "Grupos de verdade no Papo",
+      "body": "Mensagem de grupo vai pro grupo certo, botão Atualizar pela história refaz grupos e contatos, e cada grupo tem tela de dados com participantes, recado e mensagem direta."
+    },
     {
       "id": "lab-0.68.0-2026-12-17",
       "date": "2026-12-17",
@@ -159,14 +167,6 @@
       "tag": "novidade",
       "title": "Memória sem travar",
       "body": "A memória do mundo não trava mais em cenas adultas: resume de forma breve e, se o modelo recusar, tenta com o modelo do narrador."
-    },
-    {
-      "id": "lab-0.57.0-2026-12-16",
-      "date": "2026-12-16",
-      "version": "0.57.0",
-      "tag": "novidade",
-      "title": "Fofoca com motivo",
-      "body": "O narrador sabe em quais cenas cada personagem não estava: ninguém fica sabendo do que não viu, a não ser que alguém conte."
     }
   ]
 }
