@@ -1,13 +1,21 @@
 {
   "app": "orbit-lab",
   "manifestVersion": 1,
-  "latestVersion": "0.70.1",
-  "latestVersionCode": 242,
-  "publishedAt": "2026-12-17",
-  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.70.1/orbit.apk",
+  "latestVersion": "0.70.3",
+  "latestVersionCode": 244,
+  "publishedAt": "2026-12-18",
+  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.70.3/orbit.apk",
   "minSupportedVersion": "0.1.0",
   "mandatory": false,
   "news": [
+    {
+      "id": "lab-0.70.3-2026-12-18",
+      "date": "2026-12-18",
+      "version": "0.70.3",
+      "tag": "novidade",
+      "title": "Bateria, agenda e corpo mais justos",
+      "body": "Celular carrega quando a história diz e dura mais; agenda no dia certo; comer e dormir na cena atualizam o corpo; conversa privada não vira papo do grupo."
+    },
     {
       "id": "lab-0.70.1-2026-12-17",
       "date": "2026-12-17",
@@ -159,14 +167,6 @@
       "tag": "novidade",
       "title": "Fotos de verdade no celular",
       "body": "Quando alguém manda uma foto pelo celular, ela aparece como foto na conversa e na galeria (e vira imagem, se as fotos com IA estiverem ligadas), em vez de texto entre colchetes."
-    },
-    {
-      "id": "lab-0.57.3-2026-12-16",
-      "date": "2026-12-16",
-      "version": "0.57.3",
-      "tag": "novidade",
-      "title": "Saldo em bilhões",
-      "body": "O banco agora entende 2B, bn, M e billion, e conserta a conta que tinha ficado com o número sem o bilhão."
     }
   ]
 }
