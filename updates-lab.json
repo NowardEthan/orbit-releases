@@ -1,13 +1,21 @@
 {
   "app": "orbit-lab",
   "manifestVersion": 1,
-  "latestVersion": "0.70.3",
-  "latestVersionCode": 244,
+  "latestVersion": "0.71.0",
+  "latestVersionCode": 245,
   "publishedAt": "2026-12-18",
-  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.70.3/orbit.apk",
+  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.71.0/orbit.apk",
   "minSupportedVersion": "0.1.0",
   "mandatory": false,
   "news": [
+    {
+      "id": "lab-0.71.0-2026-12-18",
+      "date": "2026-12-18",
+      "version": "0.71.0",
+      "tag": "novidade",
+      "title": "Celular em sincronia com a história",
+      "body": "Relógio não volta nem trava, bateria não reseta, celular não some do inventário, contatos entram quando vocês trocam número e o estado atrasado não sobrescreve o turno novo."
+    },
     {
       "id": "lab-0.70.3-2026-12-18",
       "date": "2026-12-18",
@@ -159,14 +167,6 @@
       "tag": "novidade",
       "title": "Desfazer de verdade",
       "body": "Refazer ou apagar a última narração volta dinheiro, bateria, XP e relações. Relação acima de 100 vira «Além do máximo». No máximo 5 objetivos ativos e narração em português limpo."
-    },
-    {
-      "id": "lab-0.57.4-2026-12-16",
-      "date": "2026-12-16",
-      "version": "0.57.4",
-      "tag": "novidade",
-      "title": "Fotos de verdade no celular",
-      "body": "Quando alguém manda uma foto pelo celular, ela aparece como foto na conversa e na galeria (e vira imagem, se as fotos com IA estiverem ligadas), em vez de texto entre colchetes."
     }
   ]
 }
