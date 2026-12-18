@@ -1,13 +1,21 @@
 {
   "app": "orbit-lab",
   "manifestVersion": 1,
-  "latestVersion": "0.75.0",
-  "latestVersionCode": 252,
+  "latestVersion": "0.76.0",
+  "latestVersionCode": 253,
   "publishedAt": "2026-12-18",
-  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.75.0/orbit.apk",
+  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.76.0/orbit.apk",
   "minSupportedVersion": "0.1.0",
   "mandatory": false,
   "news": [
+    {
+      "id": "lab-0.76.0-2026-12-18",
+      "date": "2026-12-18",
+      "version": "0.76.0",
+      "tag": "novidade",
+      "title": "Roleplay 0.76.0: Papo vivo",
+      "body": "Contatos com rotina (ocupado, dormindo) e resposta no relógio do jogo, jeito de digitar de cada um, responder pelo aviso, fixar e silenciar conversas."
+    },
     {
       "id": "lab-0.75.0-2026-12-18",
       "date": "2026-12-18",
@@ -159,14 +167,6 @@
       "tag": "novidade",
       "title": "Roleplay: vida justa e narrador assistido",
       "body": "Crie mundos conversando com a IA. Emprego com salário pago pelo app, faltas e contas fixas. O narrador respeita quem está na cena, responde suas perguntas e não repete. Conferência do narrador no Arquivo."
-    },
-    {
-      "id": "lab-0.60.0-2026-12-16",
-      "date": "2026-12-16",
-      "version": "0.60.0",
-      "tag": "novidade",
-      "title": "Épocas e poderes no roleplay",
-      "body": "Mundos históricos, medievais e do futuro sem anacronismo: cartas e bolsa de moedas no lugar do celular. Mundos com poderes ganham mana e habilidades."
     }
   ]
 }
