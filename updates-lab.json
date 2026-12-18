@@ -1,13 +1,21 @@
 {
   "app": "orbit-lab",
   "manifestVersion": 1,
-  "latestVersion": "0.74.0",
-  "latestVersionCode": 251,
+  "latestVersion": "0.75.0",
+  "latestVersionCode": 252,
   "publishedAt": "2026-12-18",
-  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.74.0/orbit.apk",
+  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.75.0/orbit.apk",
   "minSupportedVersion": "0.1.0",
   "mandatory": false,
   "news": [
+    {
+      "id": "lab-0.75.0-2026-12-18",
+      "date": "2026-12-18",
+      "version": "0.75.0",
+      "tag": "novidade",
+      "title": "Roleplay 0.75.0",
+      "body": "Gravação do roleplay em fila (mais segura) e código reorganizado pra próxima leva de melhorias."
+    },
     {
       "id": "lab-0.74.0-2026-12-18",
       "date": "2026-12-18",
@@ -159,14 +167,6 @@
       "tag": "novidade",
       "title": "Épocas e poderes no roleplay",
       "body": "Mundos históricos, medievais e do futuro sem anacronismo: cartas e bolsa de moedas no lugar do celular. Mundos com poderes ganham mana e habilidades."
-    },
-    {
-      "id": "lab-0.59.0-2026-12-16",
-      "date": "2026-12-16",
-      "version": "0.59.0",
-      "tag": "novidade",
-      "title": "Roleplay com visual novo",
-      "body": "Lista com continuar de onde parou, cena com rostos e atalhos fixos, editor de mundo e memória reorganizados, e narrador mais focado."
     }
   ]
 }
