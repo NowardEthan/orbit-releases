@@ -1,13 +1,21 @@
 {
   "app": "orbit-lab",
   "manifestVersion": 1,
-  "latestVersion": "0.71.1",
-  "latestVersionCode": 246,
+  "latestVersion": "0.71.2",
+  "latestVersionCode": 247,
   "publishedAt": "2026-12-18",
-  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.71.1/orbit.apk",
+  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.71.2/orbit.apk",
   "minSupportedVersion": "0.1.0",
   "mandatory": false,
   "news": [
+    {
+      "id": "lab-0.71.2-2026-12-18",
+      "date": "2026-12-18",
+      "version": "0.71.2",
+      "tag": "novidade",
+      "title": "Groq no roleplay",
+      "body": "Agora dá pra usar a Groq com a sua chave nos Ajustes do roleplay: modelos groq:… (GPT-OSS, Qwen) ao lado do OpenRouter."
+    },
     {
       "id": "lab-0.71.1-2026-12-18",
       "date": "2026-12-18",
@@ -159,14 +167,6 @@
       "tag": "novidade",
       "title": "Custo por narração",
       "body": "Cada narração mostra quanto custou (US$ e tokens). O aviso de mensagem na cena agora mostra quem mandou de verdade."
-    },
-    {
-      "id": "lab-0.57.7-2026-12-16",
-      "date": "2026-12-16",
-      "version": "0.57.7",
-      "tag": "novidade",
-      "title": "Fios soltos e compromissos",
-      "body": "Painel Você agora mostra os fios soltos da história (dá pra marcar como resolvido). Se você furar um compromisso, a pessoa manda mensagem cobrando."
     }
   ]
 }
