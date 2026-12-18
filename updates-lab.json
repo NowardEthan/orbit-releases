@@ -1,13 +1,21 @@
 {
   "app": "orbit-lab",
   "manifestVersion": 1,
-  "latestVersion": "0.72.0",
-  "latestVersionCode": 248,
+  "latestVersion": "0.73.0",
+  "latestVersionCode": 250,
   "publishedAt": "2026-12-18",
-  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.72.0/orbit.apk",
+  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.73.0/orbit.apk",
   "minSupportedVersion": "0.1.0",
   "mandatory": false,
   "news": [
+    {
+      "id": "lab-0.73.0-2026-12-18",
+      "date": "2026-12-18",
+      "version": "0.73.0",
+      "tag": "novidade",
+      "title": "Catálogo de modelos",
+      "body": "Guarde seus modelos (OpenRouter e Groq) em Ajustes do roleplay e troque na hora pelo ✦ no topo da cena. Inclui a correção das mensagens do celular."
+    },
     {
       "id": "lab-0.72.0-2026-12-18",
       "date": "2026-12-18",
@@ -159,14 +167,6 @@
       "tag": "novidade",
       "title": "Personagens sabem só o que viveram",
       "body": "O narrador agora sabe o que cada pessoa da cena NÃO sabe (cenas em que não estava, conversas suas com outros pelo celular) e ninguém lê notificação do seu celular. Regras de clareza e texto menos aleatório."
-    },
-    {
-      "id": "lab-0.58.0-2026-12-16",
-      "date": "2026-12-16",
-      "version": "0.58.0",
-      "tag": "novidade",
-      "title": "Mural: a rede social do jogo",
-      "body": "Novo app Mural no celular: personagens e gente da cidade postam, você posta, curte e comenta, e o narrador fica sabendo. Fotos só são geradas quando você toca. Também: refazer mensagem a partir de um ponto, fim do «null» nas respostas e contatos que não quebram mais."
     }
   ]
 }
