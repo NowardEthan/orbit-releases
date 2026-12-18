@@ -1,13 +1,21 @@
 {
   "app": "orbit-lab",
   "manifestVersion": 1,
-  "latestVersion": "0.73.0",
-  "latestVersionCode": 250,
+  "latestVersion": "0.74.0",
+  "latestVersionCode": 251,
   "publishedAt": "2026-12-18",
-  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.73.0/orbit.apk",
+  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.74.0/orbit.apk",
   "minSupportedVersion": "0.1.0",
   "mandatory": false,
   "news": [
+    {
+      "id": "lab-0.74.0-2026-12-18",
+      "date": "2026-12-18",
+      "version": "0.74.0",
+      "tag": "novidade",
+      "title": "Roleplay 0.74.0",
+      "body": "Papo em ordem pela conversa mais recente, dias e não lidas nas conversas, contato espera você terminar de mandar, voltar e rolagem da cena consertados."
+    },
     {
       "id": "lab-0.73.0-2026-12-18",
       "date": "2026-12-18",
@@ -159,14 +167,6 @@
       "tag": "novidade",
       "title": "Roleplay com visual novo",
       "body": "Lista com continuar de onde parou, cena com rostos e atalhos fixos, editor de mundo e memória reorganizados, e narrador mais focado."
-    },
-    {
-      "id": "lab-0.58.1-2026-12-16",
-      "date": "2026-12-16",
-      "version": "0.58.1",
-      "tag": "novidade",
-      "title": "Personagens sabem só o que viveram",
-      "body": "O narrador agora sabe o que cada pessoa da cena NÃO sabe (cenas em que não estava, conversas suas com outros pelo celular) e ninguém lê notificação do seu celular. Regras de clareza e texto menos aleatório."
     }
   ]
 }
