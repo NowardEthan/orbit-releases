@@ -1,13 +1,21 @@
 {
   "app": "orbit-lab",
   "manifestVersion": 1,
-  "latestVersion": "0.76.0",
-  "latestVersionCode": 253,
-  "publishedAt": "2026-12-18",
-  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.76.0/orbit.apk",
+  "latestVersion": "0.77.0",
+  "latestVersionCode": 254,
+  "publishedAt": "2026-12-19",
+  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.77.0/orbit.apk",
   "minSupportedVersion": "0.1.0",
   "mandatory": false,
   "news": [
+    {
+      "id": "lab-0.77.0-2026-12-19",
+      "date": "2026-12-19",
+      "version": "0.77.0",
+      "tag": "novidade",
+      "title": "Narrador: versões e notas",
+      "body": "Refazer guarda as versões (‹ 1/3 ›), refazer com nota, editar sua jogada e narrar de novo, tamanho da narração por mundo."
+    },
     {
       "id": "lab-0.76.0-2026-12-18",
       "date": "2026-12-18",
@@ -159,14 +167,6 @@
       "tag": "novidade",
       "title": "Roleplay: o mundo se move",
       "body": "Rotinas das pessoas, data e aniversários, feriados, clima do dia, deslocamento com passagem e tempo, cartas que levam dias em épocas antigas e boatos da praça."
-    },
-    {
-      "id": "lab-0.62.0-2026-12-16",
-      "date": "2026-12-16",
-      "version": "0.62.0",
-      "tag": "novidade",
-      "title": "Roleplay: vida justa e narrador assistido",
-      "body": "Crie mundos conversando com a IA. Emprego com salário pago pelo app, faltas e contas fixas. O narrador respeita quem está na cena, responde suas perguntas e não repete. Conferência do narrador no Arquivo."
     }
   ]
 }
