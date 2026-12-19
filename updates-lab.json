@@ -1,13 +1,21 @@
 {
   "app": "orbit-lab",
   "manifestVersion": 1,
-  "latestVersion": "0.78.2",
-  "latestVersionCode": 257,
+  "latestVersion": "0.79.0",
+  "latestVersionCode": 258,
   "publishedAt": "2026-12-19",
-  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.78.2/orbit.apk",
+  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.79.0/orbit.apk",
   "minSupportedVersion": "0.1.0",
   "mandatory": false,
   "news": [
+    {
+      "id": "lab-0.79.0-2026-12-19",
+      "date": "2026-12-19",
+      "version": "0.79.0",
+      "tag": "novidade",
+      "title": "Lojas de verdade",
+      "body": "No app Lojas, mundos numa cidade real (ou perto de uma) mostram lojas de verdade da região, com produtos reais, preço, foto e link."
+    },
     {
       "id": "lab-0.78.2-2026-12-19",
       "date": "2026-12-19",
@@ -159,14 +167,6 @@
       "tag": "novidade",
       "title": "Celular ligado à história",
       "body": "Novos apps no celular do roleplay: Por perto (lugares do bairro com horário e preço), Busca, Pistas e grupos nas Mensagens. O Mural ganhou a aba Perto de você, encontros marcados por mensagem vão pra agenda e dá pra mostrar um post pra alguém."
-    },
-    {
-      "id": "lab-0.66.3-2026-12-17",
-      "date": "2026-12-17",
-      "version": "0.66.3",
-      "tag": "novidade",
-      "title": "Roleplay mais coerente",
-      "body": "Cada pessoa tem um laço fixo com você (sogra, namorada…) e o narrador não inverte mais; o que você só pensa ninguém ouve; mensagens repetidas saem da cena. Também: carregar o celular pelo app, investimentos no banco e Pix sem contar duas vezes."
     }
   ]
 }
