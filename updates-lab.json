@@ -1,13 +1,21 @@
 {
   "app": "orbit-lab",
   "manifestVersion": 1,
-  "latestVersion": "0.78.1",
-  "latestVersionCode": 256,
+  "latestVersion": "0.78.2",
+  "latestVersionCode": 257,
   "publishedAt": "2026-12-19",
-  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.78.1/orbit.apk",
+  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.78.2/orbit.apk",
   "minSupportedVersion": "0.1.0",
   "mandatory": false,
   "news": [
+    {
+      "id": "lab-0.78.2-2026-12-19",
+      "date": "2026-12-19",
+      "version": "0.78.2",
+      "tag": "novidade",
+      "title": "Segredos ficam em segredo",
+      "body": "Mural, grupos e buscas não sabem mais o que aconteceu longe deles: cada pessoa só comenta o que viu."
+    },
     {
       "id": "lab-0.78.1-2026-12-19",
       "date": "2026-12-19",
@@ -159,14 +167,6 @@
       "tag": "novidade",
       "title": "Roleplay mais coerente",
       "body": "Cada pessoa tem um laço fixo com você (sogra, namorada…) e o narrador não inverte mais; o que você só pensa ninguém ouve; mensagens repetidas saem da cena. Também: carregar o celular pelo app, investimentos no banco e Pix sem contar duas vezes."
-    },
-    {
-      "id": "lab-0.65.1-2026-12-17",
-      "date": "2026-12-17",
-      "version": "0.65.1",
-      "tag": "novidade",
-      "title": "Roleplay: carreira e correções",
-      "body": "Avaliação mensal com promoção, aumento, advertência e demissão. Experiência por área e vagas da semana com chance e indicação. Corrigido: personagem aparecendo do seu lado sem estar na cena."
     }
   ]
 }
