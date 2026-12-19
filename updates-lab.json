@@ -1,13 +1,21 @@
 {
   "app": "orbit-lab",
   "manifestVersion": 1,
-  "latestVersion": "0.78.0",
-  "latestVersionCode": 255,
+  "latestVersion": "0.78.1",
+  "latestVersionCode": 256,
   "publishedAt": "2026-12-19",
-  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.78.0/orbit.apk",
+  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.78.1/orbit.apk",
   "minSupportedVersion": "0.1.0",
   "mandatory": false,
   "news": [
+    {
+      "id": "lab-0.78.1-2026-12-19",
+      "date": "2026-12-19",
+      "version": "0.78.1",
+      "tag": "novidade",
+      "title": "Banco consertado",
+      "body": "«2 cafés por 12 mil» não acontece mais: o número do item grudava no valor. O saldo errado da carteira é consertado ao abrir o banco. Extrato separado por dia e com detalhe ao tocar."
+    },
     {
       "id": "lab-0.78.0-2026-12-19",
       "date": "2026-12-19",
@@ -159,14 +167,6 @@
       "tag": "novidade",
       "title": "Roleplay: carreira e correções",
       "body": "Avaliação mensal com promoção, aumento, advertência e demissão. Experiência por área e vagas da semana com chance e indicação. Corrigido: personagem aparecendo do seu lado sem estar na cena."
-    },
-    {
-      "id": "lab-0.64.0-2026-12-17",
-      "date": "2026-12-17",
-      "version": "0.64.0",
-      "tag": "novidade",
-      "title": "Roleplay: corpo e preços",
-      "body": "Fome, sono e ferimentos andam com o relógio da história. Compras comuns têm preço de verdade e o app cobra. Você só usa o que tem no inventário."
     }
   ]
 }
