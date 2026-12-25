@@ -1,13 +1,21 @@
 {
   "app": "orbit-lab",
   "manifestVersion": 1,
-  "latestVersion": "0.79.0",
-  "latestVersionCode": 258,
-  "publishedAt": "2026-12-19",
-  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.79.0/orbit.apk",
+  "latestVersion": "0.80.0",
+  "latestVersionCode": 259,
+  "publishedAt": "2026-12-25",
+  "apkUrl": "https://github.com/NowardEthan/orbit-lab-releases/releases/download/v0.80.0/orbit.apk",
   "minSupportedVersion": "0.1.0",
   "mandatory": false,
   "news": [
+    {
+      "id": "lab-0.80.0-2026-12-25",
+      "date": "2026-12-25",
+      "version": "0.80.0",
+      "tag": "novidade",
+      "title": "Sistema de jogo",
+      "body": "Histórias com um Sistema agora têm missões, pontos e recompensas guardados pelo app, com cartões na cena. O narrador também pode criar atributos novos, como Sorte."
+    },
     {
       "id": "lab-0.79.0-2026-12-19",
       "date": "2026-12-19",
@@ -159,14 +167,6 @@
       "tag": "novidade",
       "title": "Criador de mundo mais firme",
       "body": "O chat de criação tenta de novo sozinho quando a internet cai, tem botão Tentar de novo, deixa editar, refazer ou apagar falas, guarda a conversa pra retomar e ganhou atalhos rápidos."
-    },
-    {
-      "id": "lab-0.67.0-2026-12-17",
-      "date": "2026-12-17",
-      "version": "0.67.0",
-      "tag": "novidade",
-      "title": "Celular ligado à história",
-      "body": "Novos apps no celular do roleplay: Por perto (lugares do bairro com horário e preço), Busca, Pistas e grupos nas Mensagens. O Mural ganhou a aba Perto de você, encontros marcados por mensagem vão pra agenda e dá pra mostrar um post pra alguém."
     }
   ]
 }
